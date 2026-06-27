@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa do Açaí | O Açaí Mais Cremoso de Taubaté - SP</title>
+    
+    <meta name="description" content="Procurando o melhor açaí em Taubaté? A Casa do Açaí no Residencial Estoril oferece o açaí mais cremoso, frutas frescas e delivery rápido. Monte do seu jeito!">
+    <meta name="keywords" content="Açaí em Taubaté, Açaiteria no Residencial Estoril, Delivery de Açaí, Melhor Açaí de Taubaté, Açaí Premium, Açaiteria">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:title" content="Casa do Açaí | O Açaí Mais Cremoso de Taubaté - SP">
+    <meta property="og:description" content="Sabores irresistíveis e cremosidade incomparável no Residencial Estoril. Peça já o seu delivery!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wa.me/5512996328936">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        const CONFIG_LOJA = {
+            whatsapp: "5512996328936" // Número do WhatsApp com DDD (apenas números)
+        };
+
+        const CONFIG_PRODUTOS = {
+            "copo-tradicional": {
+                id: "copo-tradicional",
+                nome: "Copo Tradicional",
+                preco: 18.90,
+                linkPagamento: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI"
+            },
+            "power-fit": {
+                id: "power-fit",
+                nome: "Açaí Power Fit",
+                preco: 22.00,
+                linkPagamento: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI"
+            },
+            "tigela-suprema": {
+                id: "tigela-suprema",
+                nome: "Tigela Suprema",
+                preco: 26.50,
+                linkPagamento: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI"
+            },
+            "acai-nutella": {
+                id: "acai-nutella",
+                nome: "Açaí com Nutella",
+                preco: 28.00,
+                linkPagamento: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI"
+            },
+            "combo-familia": {
+                id: "combo-familia",
+                nome: "Combo Família",
+                preco: 49.90,
+                linkPagamento: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI"
+            },
+            "explosao-frutas": {
+                id: "explosao-frutas",
+                nome: "Explosão de Frutas",
+                preco: 24.00,
+                linkPagamento: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI"
+            },
+            "monte-seu-jeito": {
+                id: "monte-seu-jeito",
+                nome: "Açaí Customizado (Monte do Seu Jeito)",
+                preco: 25.00, // Preço médio estimado ou inicial para checkout direto
+                linkPagamento: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI"
+            }
+        };
+    </script>
+    <style>
+        /* --- DESIGN SYSTEM & VARIÁVEIS --- */
+        :root {
+            --roxo-premium: #4B5694;
+            --verde-cta: #07CAD0;
+            --verde-hover: #05a8b0;
+            --amarelo-destaque: #F0E76F;
+            --branco: #FFFFFF;
+            --cinza-claro: #F8F9FA;
+            --cinza-texto: #333333;
+            --cinza-mutado: #666666;
+            --font-titulos: 'Bebas Neue', sans-serif;
+            --font-textos: 'Montserrat', sans-serif;
+            --shadow-premium: 0 15px 35px rgba(75, 86, 148, 0.1), 0 5px 15px rgba(0, 0, 0, 0.05);
+            --shadow-hover: 0 20px 40px rgba(75, 86, 148, 0.2), 0 10px 20px rgba(0, 0, 0, 0.08);
+            --transition-suave: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        /* --- RESET & CONFIGURAÇÕES BÁSICAS --- */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-textos);
+            background-color: var(--branco);
+            color: var(--cinza-texto);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        /* --- TIPOGRAFIA COMPLEMENTAR --- */
+        h1, h2, h3, h4 {
+            font-family: var(--font-titulos);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 400;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: var(--roxo-premium);
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--cinza-mutado);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 50px auto;
+            font-weight: 400;
+        }
+
+        .highlight-purple {
+            color: var(--roxo-premium);
+            font-weight: 700;
+        }
+
+        /* --- COMPONENTES REUTILIZÁVEIS (BOTÕES) --- */
+        .btn-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--verde-cta);
+            color: var(--branco);
+            font-family: var(--font-textos);
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            padding: 16px 32px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition-suave);
+            box-shadow: 0 4px 15px rgba(7, 202, 208, 0.3);
+        }
+
+        .btn-cta:hover {
+            background-color: var(--verde-hover);
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 25px rgba(7, 202, 208, 0.5);
+        }
+
+        .btn-cta i {
+            font-size: 1.2rem;
+        }
+
+        /* Estilos para a nova estrutura de ações do produto */
+        .botoes-acoes {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+            margin-top: auto;
+        }
+
+        .btn-adicionar-carrinho {
+            background-color: var(--roxo-premium);
+            color: var(--branco);
+            padding: 12px 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            border-radius: 8px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition-suave);
+        }
+
+        .btn-adicionar-carrinho:hover {
+            background-color: #3b4375;
+            transform: translateY(-2px);
+        }
+
+        .btn-comprar-agora {
+            background-color: #F0E76F;
+            color: #333;
+            padding: 12px 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            border-radius: 8px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition-suave);
+        }
+
+        .btn-comprar-agora:hover {
+            background-color: #ded452;
+            transform: translateY(-2px);
+        }
+
+        /* --- LAYOUT GLOBAL & SEÇÕES --- */
+        section {
+            padding: 100px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* --- HEADER FIXO --- */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition-suave);
+        }
+
+        .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+            object-fit: contain;
+            border-radius: 4px;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .nav-link {
+            font-family: var(--font-textos);
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--roxo-premium);
+            text-transform: uppercase;
+            position: relative;
+            transition: var(--transition-suave);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--verde-cta);
+            transition: var(--transition-suave);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Botão do Carrinho no Header */
+        .header-cart-btn {
+            background: none;
+            border: none;
+            position: relative;
+            cursor: pointer;
+            color: var(--roxo-premium);
+            font-size: 1.4rem;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-suave);
+        }
+
+        .header-cart-btn:hover {
+            color: var(--verde-cta);
+            transform: scale(1.05);
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: var(--verde-cta);
+            color: var(--branco);
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Menu Mobile Hamburguer */
+        .menu-toggle {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--roxo-premium);
+            cursor: pointer;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 650px;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)), url('https://i.postimg.cc/Z52rMFBH/capa.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+            margin-top: 0;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 5rem;
+            color: var(--branco);
+            line-height: 1;
+            margin-bottom: 20px;
+            text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero h1 span {
+            color: var(--amarelo-destaque);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--cinza-claro);
+            margin-bottom: 35px;
+            font-weight: 300;
+            text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-microcopy {
+            display: block;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 400;
+        }
+
+        /* --- DIFERENCIAIS (4 COLUNAS) --- */
+        .diferenciais {
+            background-color: var(--branco);
+        }
+
+        .grid-diferenciais {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .card-diferencial {
+            background-color: var(--cinza-claro);
+            padding: 40px 30px;
+            border-radius: 16px;
+            text-align: center;
+            transition: var(--transition-suave);
+            box-shadow: var(--shadow-premium);
+            border-bottom: 4px solid transparent;
+        }
+
+        .card-diferencial:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-bottom-color: var(--verde-cta);
+        }
+
+        .card-diferencial i {
+            font-size: 2.5rem;
+            color: var(--roxo-premium);
+            margin-bottom: 20px;
+            transition: var(--transition-suave);
+        }
+
+        .card-diferencial:hover i {
+            transform: scale(1.1);
+            color: var(--verde-cta);
+        }
+
+        .card-diferencial h3 {
+            font-size: 1.5rem;
+            color: var(--roxo-premium);
+            margin-bottom: 12px;
+        }
+
+        .card-diferencial p {
+            font-size: 0.95rem;
+            color: var(--cinza-texto);
+            font-weight: 400;
+        }
+
+        /* --- CARDÁPIO (6 ITENS) --- */
+        .cardapio {
+            background-color: var(--cinza-claro);
+        }
+
+        .grid-cardapio {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .card-item {
+            background-color: var(--branco);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-premium);
+            transition: var(--transition-suave);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .img-box {
+            position: relative;
+            overflow: hidden;
+            height: 240px;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-suave);
+        }
+
+        .card-item:hover .img-box img {
+            transform: scale(1.08);
+        }
+
+        .card-info {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-info h3 {
+            font-size: 1.6rem;
+            color: var(--roxo-premium);
+            margin-bottom: 10px;
+        }
+
+        .card-info p {
+            font-size: 0.9rem;
+            color: var(--cinza-mutado);
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .card-meta {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+            margin-top: auto;
+            width: 100%;
+        }
+
+        .price {
+            font-family: var(--font-titulos);
+            font-size: 1.8rem;
+            color: var(--roxo-premium);
+        }
+
+        /* --- MONTE DO SEU JEITO (TIMELINE) --- */
+        .monte-do-seu-jeito {
+            background-color: var(--branco);
+        }
+
+        .grid-timeline {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            position: relative;
+        }
+
+        .step-card {
+            background: var(--cinza-claro);
+            padding: 40px 25px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: var(--shadow-premium);
+            transition: var(--transition-suave);
+            position: relative;
+        }
+
+        .step-card:hover {
+            transform: scale(1.03);
+            box-shadow: var(--shadow-hover);
+            background-color: var(--branco);
+            outline: 2px solid var(--roxo-premium);
+        }
+
+        .step-number {
+            font-family: var(--font-titulos);
+            font-size: 3.5rem;
+            color: rgba(75, 86, 148, 0.15);
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            line-height: 1;
+            transition: var(--transition-suave);
+        }
+
+        .step-card:hover .step-number {
+            color: var(--verde-cta);
+            transform: scale(1.1);
+        }
+
+        .step-card i {
+            font-size: 2.8rem;
+            color: var(--roxo-premium);
+            margin-bottom: 15px;
+        }
+
+        .step-card h3 {
+            font-size: 1.4rem;
+            color: var(--roxo-premium);
+            margin-bottom: 10px;
+        }
+
+        .step-card p {
+            font-size: 0.9rem;
+            color: var(--cinza-texto);
+        }
+
+        /* --- SOBRE A CASA DO AÇAÍ --- */
+        .sobre {
+            background-color: var(--cinza-claro);
+        }
+
+        .grid-sobre {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 50px;
+            align-items: center;
+        }
+
+        .sobre-texto h2 {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .sobre-texto p {
+            font-size: 1rem;
+            color: var(--cinza-texto);
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .sobre-texto .btn-cta {
+            margin-top: 15px;
+        }
+
+        /* Galeria Assimétrica Premium */
+        .sobre-galeria {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .galeria-img {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-premium);
+        }
+
+        .galeria-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-suave);
+        }
+
+        .galeria-img:hover img {
+            transform: scale(1.06);
+        }
+
+        .img-v {
+            grid-row: span 2;
+            height: 415px;
+        }
+
+        .img-q {
+            height: 200px;
+        }
+
+        /* --- AVALIAÇÕES (PROVA SOCIAL) --- */
+        .avaliacoes {
+            background-color: var(--branco);
+        }
+
+        .grid-avaliacoes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card-avaliacao {
+            background-color: var(--cinza-claro);
+            padding: 30px 20px;
+            border-radius: 16px;
+            box-shadow: var(--shadow-premium);
+            transition: var(--transition-suave);
+        }
+
+        .card-avaliacao:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .cliente-perfil {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .cliente-perfil img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--roxo-premium);
+        }
+
+        .cliente-info h4 {
+            font-family: var(--font-textos);
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--roxo-premium);
+            text-transform: none;
+            letter-spacing: 0;
+        }
+
+        .estrelas {
+            color: #FFC107;
+            font-size: 0.8rem;
+            margin-top: 2px;
+        }
+
+        .card-avaliacao p {
+            font-size: 0.88rem;
+            color: var(--cinza-texto);
+            font-style: italic;
+        }
+
+        /* --- LOCALIZAÇÃO --- */
+        .localizacao {
+            background-color: var(--cinza-claro);
+        }
+
+        .grid-localizacao {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .loc-texto h2 {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .loc-texto p {
+            font-size: 1.05rem;
+            margin-bottom: 30px;
+        }
+
+        .info-endereco {
+            margin-bottom: 35px;
+        }
+
+        .info-linha {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            color: var(--cinza-texto);
+        }
+
+        .info-linha i {
+            color: var(--roxo-premium);
+            font-size: 1.2rem;
+            width: 20px;
+        }
+
+        .mapa-box {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-premium);
+            height: 400px;
+            width: 100%;
+        }
+
+        .mapa-box iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* --- CTA FINAL --- */
+        .cta-final {
+            background-color: var(--roxo-premium);
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-final::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .cta-final-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-final h2 {
+            font-size: 3.5rem;
+            color: var(--branco);
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .cta-final h2 span {
+            color: var(--amarelo-destaque);
+        }
+
+        .cta-final p {
+            font-size: 1.15rem;
+            color: var(--cinza-claro);
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .cta-final .btn-cta {
+            font-size: 1.1rem;
+            padding: 20px 45px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        /* --- RODAPÉ --- */
+        .footer {
+            background-color: #1A1D29;
+            color: rgba(255,255,255,0.7);
+            padding: 60px 20px 30px 20px;
+        }
+
+        .grid-footer {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-brand h3 {
+            font-size: 1.8rem;
+            color: var(--branco);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-brand h3 i {
+            color: var(--verde-cta);
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .footer-links h4, .footer-social h4 {
+            font-family: var(--font-textos);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--branco);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .footer-links ul {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-links a {
+            font-size: 0.9rem;
+            transition: var(--transition-suave);
+        }
+
+        .footer-links a:hover {
+            color: var(--verde-cta);
+            padding-left: 5px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255,255,255,0.05);
+            color: var(--branco);
+            font-size: 1.1rem;
+            transition: var(--transition-suave);
+        }
+
+        .social-icons a:hover {
+            background-color: var(--verde-cta);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        /* --- BOTÃO FLUTUANTE WHATSAPP --- */
+        .wpp-floating {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: var(--branco);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 999;
+            transition: var(--transition-suave);
+            animation: bounceWpp 2s infinite;
+        }
+
+        .wpp-floating:hover {
+            background-color: #20ba5a;
+            transform: scale(1.1);
+        }
+
+        @keyframes bounceWpp {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* --- SIDEBAR DO CARRINHO --- */
+        .cart-sidebar {
+            position: fixed;
+            top: 0;
+            right: -400px;
+            width: 100%;
+            max-width: 400px;
+            height: 100dc;
+            height: 100vh;
+            background-color: var(--branco);
+            box-shadow: -5px 0 25px rgba(0,0,0,0.15);
+            z-index: 2000;
+            transition: var(--transition-suave);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-sidebar.open {
+            right: 0;
+        }
+
+        .cart-header {
+            padding: 20px;
+            background-color: var(--roxo-premium);
+            color: var(--branco);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .cart-header h3 {
+            font-size: 1.5rem;
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            color: var(--branco);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .cart-items-container {
+            flex-grow: 1;
+            overflow-y: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .cart-item-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .cart-item-info {
+            flex-grow: 1;
+            padding-right: 10px;
+        }
+
+        .cart-item-title {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--cinza-texto);
+        }
+
+        .cart-item-price {
+            color: var(--roxo-premium);
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-top: 2px;
+        }
+
+        .cart-item-qty-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--cinza-claro);
+            padding: 5px 10px;
+            border-radius: 6px;
+        }
+
+        .qty-btn {
+            background: none;
+            border: none;
+            color: var(--roxo-premium);
+            font-weight: 700;
+            cursor: pointer;
+            padding: 0 4px;
+        }
+
+        .qty-val {
+            font-size: 0.9rem;
+            font-weight: 600;
+            min-width: 15px;
+            text-align: center;
+        }
+
+        .remove-item-btn {
+            background: none;
+            border: none;
+            color: #ff4d4d;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-left: 10px;
+        }
+
+        .cart-empty-message {
+            text-align: center;
+            color: var(--cinza-mutado);
+            margin-top: 40px;
+            font-size: 0.95rem;
+        }
+
+        .cart-footer {
+            padding: 20px;
+            background-color: var(--cinza-claro);
+            border-top: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .cart-total-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            font-family: var(--font-titulos);
+            font-size: 1.8rem;
+            color: var(--roxo-premium);
+        }
+
+        .btn-checkout-cart {
+            width: 100%;
+            background-color: var(--verde-cta);
+            color: var(--branco);
+            padding: 15px;
+            border: none;
+            border-radius: 50px;
+            font-family: var(--font-textos);
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(7, 202, 208, 0.3);
+            transition: var(--transition-suave);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn-checkout-cart:hover {
+            background-color: var(--verde-hover);
+            box-shadow: 0 6px 20px rgba(7, 202, 208, 0.5);
+        }
+
+        .cart-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: rgba(0,0,0,0.4);
+            z-index: 1999;
+            display: none;
+        }
+
+        .cart-overlay.open {
+            display: block;
+        }
+
+        /* --- ANIMAÇÕES DE SCROLL REVEAL CLASSE BÁSICA --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- RESPONSIVIDADE (MEDIA QUERIES AVANÇADAS) --- */
+        @media (max-width: 1200px) {
+            .grid-cardapio {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .grid-diferenciais {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .grid-timeline {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .grid-avaliacoes {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .section-title { font-size: 2.3rem; }
+            .hero h1 { font-size: 3.8rem; }
+            .grid-sobre {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .grid-localizacao {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .menu-toggle {
+                display: block;
+                order: 3;
+            }
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--branco);
+                flex-direction: column;
+                padding: 30px 0;
+                gap: 20px;
+                box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+                display: none;
+            }
+            .nav-menu.open {
+                display: flex;
+            }
+            .header-container {
+                padding: 15px 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 60px 15px; }
+            .hero h1 { font-size: 3rem; }
+            .hero p { font-size: 1.1rem; }
+            .grid-cardapio, .grid-diferenciais, .grid-timeline, .grid-avaliacoes {
+                grid-template-columns: 1fr;
+            }
+            .grid-footer {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .cta-final h2 { font-size: 2.4rem; }
+            .img-v { height: 280px; }
+            .img-q { height: 135px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 2.5rem; }
+            .section-title { font-size: 1.9rem; }
+            .wpp-floating { width: 50px; height: 50px; font-size: 1.6rem; bottom: 20px; right: 20px; }
+        }
+
+        /* Ultra-wide support */
+        @media (min-width: 1920px) {
+            .container { max-width: 1500px; }
+            .grid-cardapio { grid-template-columns: repeat(3, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="#inicio" class="logo">
+                <img src="https://i.postimg.cc/Hxxj4tqJ/images-(4).jpg" alt="Casa do Açaí Logo">
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#diferenciais" class="nav-link">Diferenciais</a>
+                <a href="#cardapio" class="nav-link">Cardápio</a>
+                <a href="#monte-seu-jeito" class="nav-link">Monte do Seu Jeito</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#avaliacoes" class="nav-link">Avaliações</a>
+                <a href="#localizacao" class="nav-link">Localização</a>
+            </nav>
+
+            <button class="header-cart-btn" id="openCartBtn" aria-label="Abrir Carrinho">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-badge" id="cartBadgeCount">0</span>
+            </button>
+
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>O Açaí Mais Cremoso de <span>Taubaté</span></h1>
+            <p>Sabores irresistíveis, ingredientes selecionados e combinações perfeitas para transformar qualquer momento em uma experiência deliciosa.</p>
+            <a href="https://wa.me/5512996328936" target="_blank" class="btn-cta">
+                <i class="fa-brands fa-whatsapp"></i> CONVERSAR NO WHATSAPP
+            </a>
+            <span class="hero-microcopy"><i class="fa-solid fa-truck-fast"></i> Entrega rápida no Residencial Estoril e região.</span>
+        </div>
+    </section>
+
+    <section id="diferenciais" class="diferenciais container reveal">
+        <h2 class="section-title">Por que escolher a Casa do Açaí?</h2>
+        <p class="section-subtitle">Cuidamos de cada detalhe para entregar a você o melhor açaí da região, com qualidade premium garantida.</p>
+        
+        <div class="grid-diferenciais">
+            <div class="card-diferencial">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>Ingredientes Selecionados</h3>
+                <p>Trabalhamos exclusivamente com frutas frescas do dia e toppings selecionados de marcas premium.</p>
+            </div>
+            <div class="card-diferencial">
+                <i class="fa-solid fa-ice-cream"></i>
+                <h3>Açaí Cremoso de Verdade</h3>
+                <p>Nossa receita exclusiva garante uma textura incrivelmente aveludada, livre de cristais de gelo.</p>
+            </div>
+            <div class="card-diferencial">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>Monte do Seu Jeito</h3>
+                <p>São centenas de combinações possíveis para você criar a taça ou copo perfeito para sua fome.</p>
+            </div>
+            <div class="card-diferencial">
+                <i class="fa-solid fa-motorcycle"></i>
+                <h3>Delivery Rápido</h3>
+                <p>Sistema de entrega ágil para garantir que seu açaí chegue impecável e perfeitamente gelado.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="cardapio reveal">
+        <div class="container">
+            <h2 class="section-title">Nossos Campeões de Vendas</h2>
+            <p class="section-subtitle">Combinações prontas criadas por especialistas para fazer seu paladar se apaixonar imediatamente.</p>
+            
+            <div class="grid-cardapio">
+                <div class="card-item">
+                    <div class="img-box">
+                        <img src="https://i.postimg.cc/FKYV1975/tradicional.jpg" alt="Copo Tradicional" loading="lazy">
+                    </div>
+                    <div class="card-info">
+                        <h3>Copo Tradicional</h3>
+                        <p>Uma combinação cremosa feita para matar sua vontade de açaí com fatias de banana, granola crocante e muito leite em pó.</p>
+                        <div class="card-meta">
+                            <span class="price">R$ 18,90</span>
+                            <div class="botoes-acoes">
+                                <button class="btn-adicionar-carrinho" onclick="adicionarAoCarrinho('copo-tradicional')">
+                                    <i class="fa-solid fa-cart-plus"></i> Adicionar ao carrinho
+                                </button>
+                                <button class="btn-comprar-agora" onclick="comprarAgoraDirect('copo-tradicional')">
+                                    <i class="fa-solid fa-bolt"></i> Comprar agora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-item">
+                    <div class="img-box">
+                        <img src="https://i.postimg.cc/kXdVb7Yk/power_fit.jpg" alt="Açaí Power Fit" loading="lazy">
+                    </div>
+                    <div class="card-info">
+                        <h3>Açaí Power Fit</h3>
+                        <p>A energia perfeita para o seu pós-treino. Açaí puro batido acompanhado de morangos frescos, mel puro e sementes de chia.</p>
+                        <div class="card-meta">
+                            <span class="price">R$ 22,00</span>
+                            <div class="botoes-acoes">
+                                <button class="btn-adicionar-carrinho" onclick="adicionarAoCarrinho('power-fit')">
+                                    <i class="fa-solid fa-cart-plus"></i> Adicionar ao carrinho
+                                </button>
+                                <button class="btn-comprar-agora" onclick="comprarAgoraDirect('power-fit')">
+                                    <i class="fa-solid fa-bolt"></i> Comprar agora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-item">
+                    <div class="img-box">
+                        <img src="https://i.postimg.cc/vmw6YZbd/Tijela-suprema.jpg" alt="Tigela Suprema" loading="lazy">
+                    </div>
+                    <div class="card-info">
+                        <h3>Tigela Suprema</h3>
+                        <p>Para os verdadeiros amantes de açaí. Servido na tigela com camadas generosas de leite condensado, kiwi, morango e paçoca premium.</p>
+                        <div class="card-meta">
+                            <span class="price">R$ 26,50</span>
+                            <div class="botoes-acoes">
+                                <button class="btn-adicionar-carrinho" onclick="adicionarAoCarrinho('tigela-suprema')">
+                                    <i class="fa-solid fa-cart-plus"></i> Adicionar ao carrinho
+                                </button>
+                                <button class="btn-comprar-agora" onclick="comprarAgoraDirect('tigela-suprema')">
+                                    <i class="fa-solid fa-bolt"></i> Comprar agora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-item">
+                    <div class="img-box">
+                        <img src="https://i.postimg.cc/6pQtDhtB/acai-com-nutella.jpg" alt="Açaí com Nutella" loading="lazy">
+                    </div>
+                    <div class="card-info">
+                        <h3>Açaí com Nutella</h3>
+                        <p>O equilíbrio sublime entre o açaí artesanal cremoso e a original e irresistível Nutella, finalizado com canudinhos wafer.</p>
+                        <div class="card-meta">
+                            <span class="price">R$ 28,00</span>
+                            <div class="botoes-acoes">
+                                <button class="btn-adicionar-carrinho" onclick="adicionarAoCarrinho('acai-nutella')">
+                                    <i class="fa-solid fa-cart-plus"></i> Adicionar ao carrinho
+                                </button>
+                                <button class="btn-comprar-agora" onclick="comprarAgoraDirect('acai-nutella')">
+                                    <i class="fa-solid fa-bolt"></i> Comprar agora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-item">
+                    <div class="img-box">
+                        <img src="https://i.postimg.cc/LXYfBq8F/combo-Familia.jpg" alt="Combo Família" loading="lazy">
+                    </div>
+                    <div class="card-info">
+                        <h3>Combo Família</h3>
+                        <p>A felicidade compartilhada. Um balde de 1 litro do nosso açaí premium cremoso com 5 toppings embalados separadamente.</p>
+                        <div class="card-meta">
+                            <span class="price">R$ 49,90</span>
+                            <div class="botoes-acoes">
+                                <button class="btn-adicionar-carrinho" onclick="adicionarAoCarrinho('combo-familia')">
+                                    <i class="fa-solid fa-cart-plus"></i> Adicionar ao carrinho
+                                </button>
+                                <button class="btn-comprar-agora" onclick="comprarAgoraDirect('combo-familia')">
+                                    <i class="fa-solid fa-bolt"></i> Comprar agora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-item">
+                    <div class="img-box">
+                        <img src="https://i.postimg.cc/hjYSrzN9/Acai-power-Fit.jpg" alt="Explosão de Frutas" loading="lazy">
+                    </div>
+                    <div class="card-info">
+                        <h3>Explosão de Frutas</h3>
+                        <p>Uma opção refrescante e colorida carregada de vitaminas: camadas de açaí intercaladas com manga, morango, kiwi e banana.</p>
+                        <div class="card-meta">
+                            <span class="price">R$ 24,00</span>
+                            <div class="botoes-acoes">
+                                <button class="btn-adicionar-carrinho" onclick="adicionarAoCarrinho('explosao-frutas')">
+                                    <i class="fa-solid fa-cart-plus"></i> Adicionar ao carrinho
+                                </button>
+                                <button class="btn-comprar-agora" onclick="comprarAgoraDirect('explosao-frutas')">
+                                    <i class="fa-solid fa-bolt"></i> Comprar agora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="monte-seu-jeito" class="monte-do-seu-jeito container reveal">
+        <h2 class="section-title">Monte do Seu Jeito</h2>
+        <p class="section-subtitle">Crie uma obra de arte gastronômica seguindo o nosso passo a passo simples e prático.</p>
+        
+        <div class="grid-timeline">
+            <div class="step-card">
+                <span class="step-number">01</span>
+                <i class="fa-solid fa-cup-straw"></i>
+                <h3>Escolha o Tamanho</h3>
+                <p>Selecione desde o copo clássico de 300ml até a nossa tigela suprema de 700ml.</p>
+            </div>
+            <div class="step-card">
+                <span class="step-number">02</span>
+                <i class="fa-solid fa-apple-whole"></i>
+                <h3>Escolha as Frutas</h3>
+                <p>Adicione morango, banana, kiwi ou manga colhidos e picados no mesmo dia.</p>
+            </div>
+            <div class="step-card">
+                <span class="step-number">03</span>
+                <i class="fa-solid fa-cookie"></i>
+                <h3>Adicione Toppings</h3>
+                <p>Incremente com leite em pó, granola, Ovomaltine, paçoca e muito mais.</p>
+            </div>
+            <div class="step-card">
+                <span class="step-number">04</span>
+                <i class="fa-solid fa-droplet"></i>
+                <h3>Finalize com a Calda</h3>
+                <p>Complete com cobertura premium de chocolate, leite condensado ou mel silvestre.</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 40px; display: flex; flex-direction: column; align-items: center; gap: 15px;">
+            <div style="max-width: 250px; width: 100%;">
+                <div class="botoes-acoes">
+                    <button class="btn-adicionar-carrinho" onclick="adicionarAoCarrinho('monte-seu-jeito')">
+                        <i class="fa-solid fa-cart-plus"></i> Adicionar Base
+                    </button>
+                    <button class="btn-comprar-agora" onclick="comprarAgoraDirect('monte-seu-jeito')">
+                        <i class="fa-solid fa-bolt"></i> Comprar Base Agora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre reveal">
+        <div class="container grid-sobre">
+            <div class="sobre-texto">
+                <h2 class="section-title">Sabor, Tradição e Carinho Local</h2>
+                <p>A <strong>Casa do Açaí</strong> nasceu em Taubaté com o propósito firme de elevar o patamar do açaí na região do Residencial Estoril. Unimos a busca incansável pela textura perfeita ao atendimento caloroso e comunitário que você e sua família merecem.</p>
+                <p>Nossa matéria-prima passa por rigorosos controles de pureza, resultando em um product final incrivelmente cremoso e saudável, perfeito para nutrir sua rotina e adocicar seus melhores momentos.</p>
+                <a href="#cardapio" class="btn-cta">VER CARDÁPIO</a>
+            </div>
+            <div class="sobre-galeria">
+                <div class="galeria-img img-v">
+                    <img src="https://i.postimg.cc/sgT1q7fz/nossa-historia.jpg" alt="Ambiente Casa do Açaí">
+                </div>
+                <div class="galeria-img img-q">
+                    <img src="https://i.postimg.cc/9X9R0DbZ/nossa-historia.jpg" alt="Açaí com Frutas">
+                </div>
+                <div class="galeria-img img-q">
+                    <img src="https://i.postimg.cc/qMXNcW9c/nossa-historia.jpg" alt="Estilo de Vida Saudável">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="avaliacoes" class="avaliacoes container reveal">
+        <h2 class="section-title">Quem experimenta, se apaixona</h2>
+        <p class="section-subtitle">Veja o depoimento real de clientes apaixonados que não trocam nossa cremosidade por nada.</p>
+        
+        <div class="grid-avaliacoes">
+            <div class="card-avaliacao">
+                <div class="cliente-perfil">
+                    <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Mariana Silva">
+                    <div class="cliente-info">
+                        <h4>Mariana Silva</h4>
+                        <div class="estrelas">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p>"O melhor açaí de Taubaté disparado! É super cremoso e nunca vem com aqueles pedacinhos de gelo chatos. O atendimento no Residencial Estoril é excelente!"</p>
+            </div>
+
+            <div class="card-avaliacao">
+                <div class="cliente-perfil">
+                    <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Ricardo Santos">
+                    <div class="cliente-info">
+                        <h4>Ricardo Santos</h4>
+                        <div class="estrelas">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p>"Viciei no Açaí Power Fit depois da academia. As frutas são sempre fresquinhas e a entrega é extremamente rápida aqui no bairro."</p>
+            </div>
+
+            <div class="card-avaliacao">
+                <div class="cliente-perfil">
+                    <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Camila Ribeiro">
+                    <div class="cliente-info">
+                        <h4>Camila Ribeiro</h4>
+                        <div class="estrelas">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p>"O Combo Família salva os nossos finais de semana. Os acompanhamentos chegam separados e tudo bem gelado. Nota 10!"</p>
+            </div>
+
+            <div class="card-avaliacao">
+                <div class="cliente-perfil">
+                    <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Thiago Costa">
+                    <div class="cliente-info">
+                        <h4>Thiago Costa</h4>
+                        <div class="estrelas">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p>"O açaí com Nutella é de outro mundo. Maravilhoso, cremoso e com preço super justo pela qualidade premium que oferecem."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="localizacao" class="localizacao reveal">
+        <div class="container grid-localizacao">
+            <div class="loc-texto">
+                <h2 class="section-title">Venha Nos Visitar</h2>
+                <p class="highlight-purple">Estamos prontos para adoçar seu dia com o açaí mais cremoso da cidade.</p>
+                
+                <div class="info-endereco">
+                    <div class="info-linha">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Casa do Açaí, Residencial Estoril — Taubaté – SP</span>
+                    </div>
+                    <div class="info-linha">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>Todos os dias: das 12h às 22h</span>
+                    </div>
+                    <div class="info-linha">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>(12) 99632-8936</span>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/5512996328936" target="_blank" class="btn-cta">
+                    <i class="fa-solid fa-map-location-dot"></i> COMO CHEGAR
+                </a>
+            </div>
+            
+            <div class="mapa-box">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58703.11186711516!2d-45.59954845136718!3d-23.044146700000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cc4f1717fcaf0d%3A0xe54ef5fa47da6962!2sTaubat%C3%A9%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-final">
+        <div class="cta-final-content reveal">
+            <h2>Está com vontade de um <span>açaí de verdade?</span></h2>
+            <p>Não perca tempo e peça agora mesmo a sua combinação perfeita. Leveza, frescor e muita cremosidade direto na sua porta!</p>
+            <a href="#cardapio" class="btn-cta">
+                <i class="fa-solid fa-ice-cream"></i> QUERO VER OS SABORES
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container grid-footer">
+            <div class="footer-brand">
+                <h3>CASA DO AÇAÍ</h3>
+                <p>O melhor açaí premium de Taubaté, com ingredientes de alta qualidade, cremosidade artesanal incomparável e atendimento focado na sua satisfação total.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#avaliacoes">Avaliações</a></li>
+                    <li><a href="#localizacao">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Siga-nos</h4>
+                <div class="social-icons">
+                    <a href="https://wa.me/5512996328936" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/5512996328936" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://wa.me/5512996328936" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Casa do Açaí — Todos os direitos reservados. Localizado no Residencial Estoril, Taubaté - SP.</p>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <button class="close-cart" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-items-container" id="cartItemsContainer">
+            </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <span id="cartTotalValue">R$ 0,00</span>
+            </div>
+            <button class="btn-checkout-cart" id="checkoutCartBtn">
+                <i class="fa-brands fa-whatsapp"></i> Finalizar Compra
+            </button>
+        </div>
+    </div>
+
+    <a href="https://wa.me/5512996328936" target="_blank" class="wpp-floating" aria-label="Pedir pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // --- LOGICA DO MENU MOBILE ---
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+            const icon = menuToggle.querySelector('i');
+            if (navMenu.classList.contains('open')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('open');
+                const icon = menuToggle.querySelector('i');
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            });
+        });
+
+        // --- INTERSECTION OBSERVER FOR SCROLL REVEAL ---
+        const reveals = document.querySelectorAll('.reveal');
+        const options = { root: null, threshold: 0.15, rootMargin: "0px" };
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, options);
+        reveals.forEach(reveal => { observer.observe(reveal); });
+
+        // --- SISTEMA CORE DO CARRINHO (LOCALSTORAGE & DOM) ---
+        let carrinho = JSON.parse(localStorage.getItem('casa_do_acai_cart')) || [];
+
+        const openCartBtn = document.getElementById('openCartBtn');
+        const closeCartBtn = document.getElementById('closeCartBtn');
+        const cartSidebar = document.getElementById('cartSidebar');
+        const cartOverlay = document.getElementById('cartOverlay');
+        const cartItemsContainer = document.getElementById('cartItemsContainer');
+        const cartTotalValue = document.getElementById('cartTotalValue');
+        const cartBadgeCount = document.getElementById('cartBadgeCount');
+        const checkoutCartBtn = document.getElementById('checkoutCartBtn');
+
+        function toggleCart() {
+            cartSidebar.classList.toggle('open');
+            cartOverlay.classList.toggle('open');
+            if(cartSidebar.classList.contains('open')) {
+                renderizarCarrinho();
+            }
+        }
+
+        openCartBtn.addEventListener('click', toggleCart);
+        closeCartBtn.addEventListener('click', toggleCart);
+        cartOverlay.addEventListener('click', toggleCart);
+
+        function salvarCarrinho() {
+            localStorage.setItem('casa_do_acai_cart', JSON.stringify(carrinho));
+            atualizarBadge();
+        }
+
+        function atualizarBadge() {
+            const totalItens = carrinho.reduce((acc, item) => acc + item.quantidade, 0);
+            cartBadgeCount.textContent = totalItens;
+        }
+
+        function adicionarAoCarrinho(produtoId) {
+            const produtoRef = CONFIG_PRODUTOS[produtoId];
+            if (!produtoRef) return;
+
+            const itemExistente = carrinho.find(item => item.id === produtoId);
+            if (itemExistente) {
+                itemExistente.quantidade += 1;
+            } else {
+                carrinho.push({
+                    id: produtoRef.id,
+                    nome: produtoRef.nome,
+                    preco: produtoRef.preco,
+                    quantidade: 1
+                });
+            }
+            salvarCarrinho();
+            alert(`${produtoRef.nome} foi adicionado ao seu carrinho! 🛒`);
+            renderizarCarrinho();
+        }
+
+        function alterarQuantidade(produtoId, delta) {
+            const item = carrinho.find(item => item.id === produtoId);
+            if (!item) return;
+
+            item.quantidade += delta;
+            if (item.quantidade <= 0) {
+                carrinho = carrinho.filter(item => item.id !== produtoId);
+            }
+            salvarCarrinho();
+            renderizarCarrinho();
+        }
+
+        function removerItemDoCarrinho(produtoId) {
+            carrinho = carrinho.filter(item => item.id !== produtoId);
+            salvarCarrinho();
+            renderizarCarrinho();
+        }
+
+        function renderizarCarrinho() {
+            cartItemsContainer.innerHTML = '';
+            if (carrinho.length === 0) {
+                cartItemsContainer.innerHTML = '<p class="cart-empty-message">Seu carrinho está vazio.</p>';
+                cartTotalValue.textContent = 'R$ 0,00';
+                return;
+            }
+
+            let totalGeral = 0;
+            carrinho.forEach(item => {
+                const subtotal = item.preco * item.quantidade;
+                totalGeral += subtotal;
+
+                const row = document.createElement('div');
+                row.className = 'cart-item-row';
+                row.innerHTML = `
+                    <div class="cart-item-info">
+                        <div class="cart-item-title">${item.nome}</div>
+                        <div class="cart-item-price">R$ ${item.preco.toFixed(2).replace('.', ',')}</div>
+                    </div>
+                    <div class="cart-item-qty-controls">
+                        <button class="qty-btn" onclick="alterarQuantidade('${item.id}', -1)">-</button>
+                        <span class="qty-val">${item.quantidade}</span>
+                        <button class="qty-btn" onclick="alterarQuantidade('${item.id}', 1)">+</button>
+                    </div>
+                    <button class="remove-item-btn" onclick="removerItemDoCarrinho('${item.id}')" aria-label="Remover item">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                `;
+                cartItemsContainer.appendChild(row);
+            });
+
+            cartTotalValue.textContent = `R$ ${totalGeral.toFixed(2).replace('.', ',')}`;
+        }
+
+        // COMBO 1: Comprar Agora direto (Mercado Pago)
+        function comprarAgoraDirect(produtoId) {
+            const produtoRef = CONFIG_PRODUTOS[produtoId];
+            if (produtoRef && produtoRef.linkPagamento !== "COLE-O-LINK-DO-MERCADO-PAGO-AQUI") {
+                window.open(produtoRef.linkPagamento, '_blank');
+            } else {
+                alert("O link de checkout direto para este produto está em manutenção. Use a opção 'Adicionar ao carrinho' para concluir via WhatsApp!");
+            }
+        }
+
+        // COMBO 2: Finalizar Compra Coletiva via WhatsApp
+        checkoutCartBtn.addEventListener('click', () => {
+            if (carrinho.length === 0) {
+                alert("O seu carrinho está vazio.");
+                return;
+            }
+
+            let textoPedido = "Olá! Gostaria de finalizar o seguinte pedido da *Casa do Açaí*:\n\n";
+            let totalGeral = 0;
+
+            carrinho.forEach((item, index) => {
+                const subtotal = item.preco * item.quantidade;
+                totalGeral += subtotal;
+                textoPedido += `*${index + 1}. ${item.nome}*\n`;
+                textoPedido += `   Qtd: ${item.quantidade}x | Subtotal: R$ ${subtotal.toFixed(2).replace('.', ',')}\n\n`;
+            });
+
+            textoPedido += `----------------------------------\n`;
+            textoPedido += `*Valor Total dos Produtos:* R$ ${totalGeral.toFixed(2).replace('.', ',')}\n\n`;
+            textoPedido += `Por favor, me informe o valor da taxa de entrega para o meu endereço.`;
+
+            const textoCodificado = encodeURIComponent(textoPedido);
+            const urlWhatsApp = `https://wa.me/${CONFIG_LOJA.whatsapp}?text=${textoCodificado}`;
+            
+            // Limpa o carrinho após fechar a compra
+            carrinho = [];
+            salvarCarrinho();
+            toggleCart();
+
+            window.open(urlWhatsApp, '_blank');
+        });
+
+        // Inicializa o estado do badge ao carregar a página
+        atualizarBadge();
+    </script>
+</body>
+</html>
